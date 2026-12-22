@@ -1,6 +1,6 @@
 ### Hi, I'm Bryce Yu (野生Bryce)
 
-Co-founder of 非凡产研 (building an AI events and builder community). Independent AI product builder and tech content creator shipping open-source tools, browser extensions, and AI workflows from 0 to 1.
+Independent AI product builder and tech content creator. Building open-source tools, browser extensions, and AI workflows from 0 to 1.
 
 **Selected Open-Source Projects**
 
