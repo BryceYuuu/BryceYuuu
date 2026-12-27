@@ -4,6 +4,7 @@ Independent AI product builder and tech content creator. Building open-source to
 
 **Selected Open-Source Projects**
 
+- **[MySkyWish (灵感星球)](https://github.com/BryceYuuu/myskywish)** ([Play Live](https://myskywish.com/) · [60s Film](https://bryceyuuu.github.io/myskywish/)): Open-source interactive 3D web experience spanning 234 procedural cities with Three.js, React Three Fiber, and MapLibre
 - **[RUN](https://github.com/BryceYuuu/RUN)**: Bilingual relocation handbook covering 36 European countries, 110 routes, and 380+ cited sources
 - **[VidPocket](https://github.com/BryceYuuu/vidpocket-page-video-downloader)** ([Chrome Web Store](https://chromewebstore.google.com/detail/vidpocket/jpafnjdkpppdlnhhfnhaafabgkpfoaii)): Local-first Chrome extension for detecting, previewing, and saving direct videos and unencrypted HLS streams as MP4
 - **[X Follow Check](https://github.com/BryceYuuu/x-non-follower-checker)** ([Chrome Web Store](https://chromewebstore.google.com/detail/x%E6%9C%AA%E5%9B%9E%E5%85%B3%E6%A3%80%E6%B5%8B/cggmbafcakmcdibhfajdchicbackdmlj)): Manifest V3 Chrome extension for inspecting follow relationships on X
