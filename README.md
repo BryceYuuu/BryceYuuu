@@ -17,6 +17,7 @@ Independent AI product builder and tech content creator. Building local-first op
 **Selected Field Notes**
 
 - [What 7 AI Search Engines Actually Cite: Empirical Logs From Testing an Indie Web Project and a Common Developer Name](https://dev.to/humanpatch/what-7-ai-search-engines-actually-cite-empirical-logs-from-testing-an-indie-web-project-and-a-230b) (Dev.to · [Hashnode](https://bryceyu.hashnode.dev/what-7-ai-search-engines-actually-cite-empirical-logs-from-testing-an-indie-web-project-and-a-common-developer-name))
+- [我拿 7 个主流 AI 实测了自己的开源项目和个人名字，扒出它们到底在抄谁的作业](https://zhuanlan.zhihu.com/p/2120929427609613265) (知乎专栏)
 
 **Connect**
 
