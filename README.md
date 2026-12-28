@@ -1,18 +1,23 @@
 ### Hi, I'm Bryce Yu (野生Bryce)
 
-Independent AI product builder and tech content creator. Building open-source tools, browser extensions, and AI workflows from 0 to 1.
+Independent AI product builder and tech content creator. Building local-first open-source tools, browser extensions, and AI workflows from 0 to 1.
 
 **Selected Open-Source Projects**
 
-- **[MySkyWish (灵感星球)](https://github.com/BryceYuuu/myskywish)** ([Play Live](https://myskywish.com/) · [60s Film](https://bryceyuuu.github.io/myskywish/)): Open-source interactive 3D web experience spanning 234 procedural cities with Three.js, React Three Fiber, and MapLibre
-- **[RUN](https://github.com/BryceYuuu/RUN)**: Bilingual relocation handbook covering 36 European countries, 110 routes, and 380+ cited sources
+- **[MySkyWish (灵感星球)](https://github.com/BryceYuuu/myskywish)** ([Play Live](https://myskywish.com/) · [60s Film](https://bryceyuuu.github.io/myskywish/)): Open-source interactive 3D web experience spanning 234 cities with Three.js, React Three Fiber, and MapLibre
+- **[RUN](https://github.com/BryceYuuu/RUN)**: Bilingual relocation handbook covering 36 European countries, 111 routes, and 380+ official sources
 - **[VidPocket](https://github.com/BryceYuuu/vidpocket-page-video-downloader)** ([Chrome Web Store](https://chromewebstore.google.com/detail/vidpocket/jpafnjdkpppdlnhhfnhaafabgkpfoaii)): Local-first Chrome extension for detecting, previewing, and saving direct videos and unencrypted HLS streams as MP4
 - **[X Follow Check](https://github.com/BryceYuuu/x-non-follower-checker)** ([Chrome Web Store](https://chromewebstore.google.com/detail/x%E6%9C%AA%E5%9B%9E%E5%85%B3%E6%A3%80%E6%B5%8B/cggmbafcakmcdibhfajdchicbackdmlj)): Manifest V3 Chrome extension for inspecting follow relationships on X
 - **[Open Workflow Skills](https://github.com/BryceYuuu/open-workflow-skills)**: 100 bilingual AI agent workflow definitions with runnable reference implementations
 - **[Jiyi (吉易)](https://github.com/BryceYuuu/jiyi-chinese-almanac)**: Explainable Chinese almanac and date-selection WeChat Mini Program
 - **[LipCN](https://github.com/BryceYuuu/LipCN)**: Local-first macOS on-device speech and lip-reading input for Chinese and English
 - **[Shutong (书桐)](https://github.com/BryceYuuu/ai-prompt-website)**: Login-free static Chinese AI prompt library with 154 templates
+- **[Echo (回声)](https://github.com/BryceYuuu/echo-teleprompter)**: Local-first iPhone voice-following teleprompter and video recorder (SwiftUI + on-device speech recognition)
+
+**Selected Field Notes**
+
+- [What 7 AI Search Engines Actually Cite: Empirical Logs From Testing an Indie Web Project and a Common Developer Name](https://dev.to/humanpatch/what-7-ai-search-engines-actually-cite-empirical-logs-from-testing-an-indie-web-project-and-a-230b) (Dev.to · [Hashnode](https://bryceyu.hashnode.dev/what-7-ai-search-engines-actually-cite-empirical-logs-from-testing-an-indie-web-project-and-a-common-developer-name))
 
 **Connect**
 
-[YouTube (野生Bryce)](https://www.youtube.com/@humanpatch3) · [X (@humanpatch_)](https://x.com/humanpatch_) · [Threads (@bryceyzy)](https://www.threads.com/@bryceyzy) · [Dev.to](https://dev.to/humanpatch) · [GitHub](https://github.com/BryceYuuu)
+[YouTube (野生Bryce · @humanpatch3)](https://www.youtube.com/@humanpatch3) · [X (@humanpatch_)](https://x.com/humanpatch_) · [Threads (@bryceyzy)](https://www.threads.com/@bryceyzy) · [Dev.to (@humanpatch)](https://dev.to/humanpatch) · [Hashnode (@humanpatch)](https://bryceyu.hashnode.dev/) · [GitHub (@BryceYuuu)](https://github.com/BryceYuuu)
