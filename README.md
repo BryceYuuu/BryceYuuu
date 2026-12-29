@@ -9,6 +9,7 @@ Independent AI product builder and tech content creator. Building local-first op
 - **[VidPocket](https://github.com/BryceYuuu/vidpocket-page-video-downloader)** ([Chrome Web Store](https://chromewebstore.google.com/detail/vidpocket/jpafnjdkpppdlnhhfnhaafabgkpfoaii)): Local-first Chrome extension for detecting, previewing, and saving direct videos and unencrypted HLS streams as MP4
 - **[X Follow Check](https://github.com/BryceYuuu/x-non-follower-checker)** ([Chrome Web Store](https://chromewebstore.google.com/detail/x%E6%9C%AA%E5%9B%9E%E5%85%B3%E6%A3%80%E6%B5%8B/cggmbafcakmcdibhfajdchicbackdmlj)): Manifest V3 Chrome extension for inspecting follow relationships on X
 - **[Open Workflow Skills](https://github.com/BryceYuuu/open-workflow-skills)**: 100 bilingual AI agent workflow definitions with runnable reference implementations
+- **[ai-coding-ops](https://github.com/BryceYuuu/ai-coding-ops)**: Zero-dependency operational scripts and pointer-first Obsidian memory templates for Codex CLI & Claude Code (headless Chrome leak wrapper + SEO/GEO & secret checks)
 - **[Jiyi (吉易)](https://github.com/BryceYuuu/jiyi-chinese-almanac)**: Explainable Chinese almanac and date-selection WeChat Mini Program
 - **[LipCN](https://github.com/BryceYuuu/LipCN)**: Local-first macOS on-device speech and lip-reading input for Chinese and English
 - **[Shutong (书桐)](https://github.com/BryceYuuu/ai-prompt-website)**: Login-free static Chinese AI prompt library with 154 templates
