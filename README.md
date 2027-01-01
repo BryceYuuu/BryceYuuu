@@ -9,7 +9,7 @@ Independent AI product builder and tech content creator. Building local-first op
 - **[VidPocket](https://github.com/BryceYuuu/vidpocket-page-video-downloader)** ([Chrome Web Store](https://chromewebstore.google.com/detail/vidpocket/jpafnjdkpppdlnhhfnhaafabgkpfoaii)): Local-first Chrome extension for detecting, previewing, and saving direct videos and unencrypted HLS streams as MP4
 - **[X Follow Check](https://github.com/BryceYuuu/x-non-follower-checker)** ([Chrome Web Store](https://chromewebstore.google.com/detail/x%E6%9C%AA%E5%9B%9E%E5%85%B3%E6%A3%80%E6%B5%8B/cggmbafcakmcdibhfajdchicbackdmlj)): Manifest V3 Chrome extension for inspecting follow relationships on X
 - **[Open Workflow Skills](https://github.com/BryceYuuu/open-workflow-skills)**: 100 bilingual AI agent workflow definitions with runnable reference implementations
-- **[ai-coding-ops](https://github.com/BryceYuuu/ai-coding-ops)**: Zero-dependency operational scripts and pointer-first Obsidian memory templates for Codex CLI & Claude Code (headless Chrome leak wrapper + SEO/GEO & secret checks)
+- **[ai-coding-ops](https://github.com/BryceYuuu/ai-coding-ops)** ([GEO Audit Gist](https://gist.github.com/BryceYuuu/03414208ccd4e4f76ab57a3a1feb582a)): Zero-dependency operational scripts and pointer-first Obsidian memory templates for Codex CLI & Claude Code (headless Chrome leak wrapper + SEO/GEO & secret checks)
 - **[Jiyi (吉易)](https://github.com/BryceYuuu/jiyi-chinese-almanac)**: Explainable Chinese almanac and date-selection WeChat Mini Program
 - **[LipCN](https://github.com/BryceYuuu/LipCN)**: Local-first macOS on-device speech and lip-reading input for Chinese and English
 - **[Shutong (书桐)](https://github.com/BryceYuuu/ai-prompt-website)**: Login-free static Chinese AI prompt library with 154 templates
@@ -24,6 +24,7 @@ Independent AI product builder and tech content creator. Building local-first op
 - [The Zero-Backend Indie Architecture Checklist: 5 Tools Without a Monthly Server Bill](https://dev.to/humanpatch/the-zero-backend-indie-architecture-checklist-5-tools-without-a-monthly-server-bill-303o) (Dev.to · [Hashnode](https://bryceyu.hashnode.dev/the-zero-backend-indie-architecture-checklist-5-tools-without-a-monthly-server-bill))
 - [一个纯 Markdown 仓库怎么做到 5,500+ GitHub Stars？信息策展型开源项目的 4 条反常识经验](https://zhuanlan.zhihu.com/p/2122460185096614122) (知乎专栏)
 - [从 0 搭一套个人 AI 内容工作流：哪些环节该交给 Agent，哪些环节必须人自己来？](https://zhuanlan.zhihu.com/p/2122470546051023767) (知乎专栏)
+- [How a Plain-Markdown GitHub Repo Reached 5,500+ Stars: 4 Engineering Habits for Source-Tracked Knowledge Repositories](https://dev.to/humanpatch/how-a-plain-markdown-github-repo-reached-5500-stars-4-engineering-habits-for-source-tracked-2134) (Dev.to · [Hashnode](https://bryceyu.hashnode.dev/how-a-plain-markdown-github-repo-reached-5-500-stars-4-engineering-habits-for-source-tracked-knowledge-repositories))
 
 **Connect**
 
