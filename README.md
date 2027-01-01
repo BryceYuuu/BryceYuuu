@@ -21,6 +21,7 @@ Independent AI product builder and tech content creator. Building local-first op
 - [我拿 7 个主流 AI 实测了自己的开源项目和个人名字，扒出它们到底在抄谁的作业](https://zhuanlan.zhihu.com/p/2120929427609613265) (知乎专栏)
 - [Running Codex and Claude Code Across 20+ Projects: Obsidian Memory Layout & 31 GB Headless Chrome Leak](https://dev.to/humanpatch/running-codex-and-claude-code-across-20-projects-a-pointer-first-obsidian-memory-layout-and-the-3n83) (Dev.to · [Hashnode](https://bryceyu.hashnode.dev/running-codex-and-claude-code-across-20-projects-a-pointer-first-obsidian-memory-layout-and-the-31-gb-headless-chrome-leak) · [Script Gist](https://gist.github.com/BryceYuuu/f7466fd5970fa7bb0fb0f7682bef43e1))
 - [同时用 Codex 和 Claude Code 写了 20 多个项目后，我靠一套 Obsidian 架构和 5 行脚本解决了记忆乱套与 31GB 磁盘泄漏](https://zhuanlan.zhihu.com/p/2120939974124106565) (知乎专栏)
+- [2026 年快结束了，我想给准备做 AI 短剧的人泼盆冷水](https://mp.weixin.qq.com/s/I6lqyBWHzeBUdDaZ9CD71w) (微信公众号：野生Bryce)
 
 **Connect**
 
