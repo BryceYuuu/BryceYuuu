@@ -23,6 +23,7 @@ Independent AI product builder and tech content creator. Building local-first op
 - [同时用 Codex 和 Claude Code 写了 20 多个项目后，我靠一套 Obsidian 架构和 5 行脚本解决了记忆乱套与 31GB 磁盘泄漏](https://zhuanlan.zhihu.com/p/2120939974124106565) (知乎专栏)
 - [The Zero-Backend Indie Architecture Checklist: 5 Tools Without a Monthly Server Bill](https://dev.to/humanpatch/the-zero-backend-indie-architecture-checklist-5-tools-without-a-monthly-server-bill-303o) (Dev.to · [Hashnode](https://bryceyu.hashnode.dev/the-zero-backend-indie-architecture-checklist-5-tools-without-a-monthly-server-bill))
 - [一个纯 Markdown 仓库怎么做到 5,500+ GitHub Stars？信息策展型开源项目的 4 条反常识经验](https://zhuanlan.zhihu.com/p/2122460185096614122) (知乎专栏)
+- [从 0 搭一套个人 AI 内容工作流：哪些环节该交给 Agent，哪些环节必须人自己来？](https://zhuanlan.zhihu.com/p/2122470546051023767) (知乎专栏)
 
 **Connect**
 
