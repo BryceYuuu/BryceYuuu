@@ -21,6 +21,8 @@ Independent AI product builder and tech content creator. Building local-first op
 - [我拿 7 个主流 AI 实测了自己的开源项目和个人名字，扒出它们到底在抄谁的作业](https://zhuanlan.zhihu.com/p/2120929427609613265) (知乎专栏)
 - [Running Codex and Claude Code Across 20+ Projects: Obsidian Memory Layout & 31 GB Headless Chrome Leak](https://dev.to/humanpatch/running-codex-and-claude-code-across-20-projects-a-pointer-first-obsidian-memory-layout-and-the-3n83) (Dev.to · [Hashnode](https://bryceyu.hashnode.dev/running-codex-and-claude-code-across-20-projects-a-pointer-first-obsidian-memory-layout-and-the-31-gb-headless-chrome-leak) · [Script Gist](https://gist.github.com/BryceYuuu/f7466fd5970fa7bb0fb0f7682bef43e1))
 - [同时用 Codex 和 Claude Code 写了 20 多个项目后，我靠一套 Obsidian 架构和 5 行脚本解决了记忆乱套与 31GB 磁盘泄漏](https://zhuanlan.zhihu.com/p/2120939974124106565) (知乎专栏)
+- [The Zero-Backend Indie Architecture Checklist: 5 Tools Without a Monthly Server Bill](https://dev.to/humanpatch/the-zero-backend-indie-architecture-checklist-5-tools-without-a-monthly-server-bill-303o) (Dev.to · [Hashnode](https://bryceyu.hashnode.dev/the-zero-backend-indie-architecture-checklist-5-tools-without-a-monthly-server-bill))
+- [一个纯 Markdown 仓库怎么做到 5,500+ GitHub Stars？信息策展型开源项目的 4 条反常识经验](https://zhuanlan.zhihu.com/p/2122460185096614122) (知乎专栏)
 
 **Connect**
 
