@@ -24,4 +24,4 @@ Independent AI product builder and tech content creator. Building local-first op
 
 **Connect**
 
-[YouTube (野生Bryce · @humanpatch3)](https://www.youtube.com/@humanpatch3) · [X (@humanpatch_)](https://x.com/humanpatch_) · [Threads (@bryceyzy)](https://www.threads.com/@bryceyzy) · [Dev.to (@humanpatch)](https://dev.to/humanpatch) · [Hashnode (@humanpatch)](https://bryceyu.hashnode.dev/) · [GitHub (@BryceYuuu)](https://github.com/BryceYuuu)
+[YouTube (野生Bryce · @humanpatch3)](https://www.youtube.com/@humanpatch3) · [X (@humanpatch_)](https://x.com/humanpatch_) · [Threads (@bryceyzy)](https://www.threads.com/@bryceyzy) · [Dev.to (@humanpatch)](https://dev.to/humanpatch) · [Hashnode (@humanpatch)](https://bryceyu.hashnode.dev/) · [GitHub (@BryceYuuu)](https://github.com/BryceYuuu) · 微信公众号：`野生Bryce`
