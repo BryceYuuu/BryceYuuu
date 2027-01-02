@@ -25,6 +25,7 @@ Independent AI product builder and tech content creator. Building local-first op
 - [一个纯 Markdown 仓库怎么做到 5,500+ GitHub Stars？信息策展型开源项目的 4 条反常识经验](https://zhuanlan.zhihu.com/p/2122460185096614122) (知乎专栏)
 - [从 0 搭一套个人 AI 内容工作流：哪些环节该交给 Agent，哪些环节必须人自己来？](https://zhuanlan.zhihu.com/p/2122470546051023767) (知乎专栏)
 - [How a Plain-Markdown GitHub Repo Reached 5,500+ Stars: 4 Engineering Habits for Source-Tracked Knowledge Repositories](https://dev.to/humanpatch/how-a-plain-markdown-github-repo-reached-5500-stars-4-engineering-habits-for-source-tracked-2134) (Dev.to · [Hashnode](https://bryceyu.hashnode.dev/how-a-plain-markdown-github-repo-reached-5-500-stars-4-engineering-habits-for-source-tracked-knowledge-repositories))
+- [Building a Solo Creator AI Workflow: What to Delegate to Coding Agents vs. What Must Stay Human](https://dev.to/humanpatch/building-a-solo-creator-ai-workflow-what-to-delegate-to-coding-agents-vs-what-must-stay-human-1ace) (Dev.to · [Hashnode](https://bryceyu.hashnode.dev/building-a-solo-creator-ai-workflow-what-to-delegate-to-coding-agents-vs-what-must-stay-human))
 
 **Connect**
 
